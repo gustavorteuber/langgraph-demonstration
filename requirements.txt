@@ -1,0 +1,5 @@
+langgraph[openai]
+langgraph-supervisor
+langchain-openai
+langsmith
+python-dotenv

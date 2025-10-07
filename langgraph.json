@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "supervisor": "./agente_supervisor.py:graph",
+    "swarm": "./agente_swarm.py:graph"
+  },
+  "env": ".env"
+}
